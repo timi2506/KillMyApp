@@ -1,0 +1,42 @@
+{
+  "originHash" : "3c60f655850eb7eebd96c46c82cd1a5f8f013b460159cf235ebda7da7774ee46",
+  "pins" : [
+    {
+      "identity" : "keyboardshortcuts",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sindresorhus/KeyboardShortcuts.git",
+      "state" : {
+        "revision" : "1aef85578fdd4f9eaeeb8d53b7b4fc31bf08fe27",
+        "version" : "2.4.0"
+      }
+    },
+    {
+      "identity" : "searchbar",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SzpakKamil/SearchBar.git",
+      "state" : {
+        "revision" : "ab48d6f2e404cb4a7539d4d83276c92d42dcb7fa",
+        "version" : "2.1.6"
+      }
+    },
+    {
+      "identity" : "skylightwindow",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Lakr233/SkyLightWindow.git",
+      "state" : {
+        "revision" : "b7bd99f62a0673a99bed4bfd31098ca1dcdd10eb",
+        "version" : "1.0.0"
+      }
+    },
+    {
+      "identity" : "symbolpicker",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SzpakKamil/SymbolPicker.git",
+      "state" : {
+        "revision" : "f0ac44573924748cd09d2fc9af6f027b823b5fb1",
+        "version" : "1.0.2"
+      }
+    }
+  ],
+  "version" : 3
+}
